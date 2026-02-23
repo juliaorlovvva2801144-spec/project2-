@@ -1,0 +1,27 @@
+body {
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: darkslategray;
+}
+
+.link-header {
+    color: blueviolet;
+    text-decoration: none;
+    font-size: 23px;
+}
+
+.link-header:hover {
+    color: darkmagenta;
+}
+
+ul {
+    color: darkslategray;
+    font-size: 20px;
+}
+
+.markiz {
+    display: flex;
+}
